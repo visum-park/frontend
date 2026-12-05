@@ -64,12 +64,6 @@ export const MENU_CATEGORIES: MenuCategory[] = [
             badges: ["Pair"],
           },
           {
-            name: "Eggs Your Way (Pair)",
-            price: "200.00",
-            desc: "Farm-fresh eggs fried, boiled, or scrambled.",
-            badges: ["Pair", "Vegetarian"],
-          },
-          {
             name: "Mandazi (Pair)",
             price: "150.00",
             desc: "Golden-fried, lightly spiced sweet dough pillows.",
@@ -99,6 +93,18 @@ export const MENU_CATEGORIES: MenuCategory[] = [
             desc: "Golden white or brown bread with butter.",
             badges: ["4 Pcs", "Vegetarian"],
           },
+          {
+            name: "Pan Cakes (Pair)",
+            price: "150.00",
+            desc: "Fluffy, golden pancakes with a drizzle of maple syrup.",
+            badges: ["Pair", "Vegetarian"],
+          },
+          {
+            name: "French Toast (3 Pcs)",
+            price: "250.00",
+            desc: "Slices of bread dipped in a lightly spiced egg mixture grilled to golden perfection.",
+            badges: ["3 Pcs", "Vegetarian"],
+          },
         ],
       },
     ],
@@ -110,7 +116,7 @@ export const MENU_CATEGORIES: MenuCategory[] = [
     title: "Main Courses",
     subtitle: "African Specialty & Fish Dishes",
     banner:
-      "All main course food orders include an accompaniment of either Rice, Ugali, or Chapati with vegetables on the side.",
+      "All main course food orders include an accompaniment of either Rice, Ugali, or Chapati with green vegetables charged on the side.",
     groups: [
       {
         name: "African Specialty & Fish Dishes",
@@ -119,49 +125,49 @@ export const MENU_CATEGORIES: MenuCategory[] = [
             name: "Half Wet-Fried Chicken Kienyeji",
             price: "1,300.00",
             desc: "Free-range traditional chicken pot-boiled and simmered in rich natural flavors.",
-            badges: ["Kienyeji", "+ Accompaniment & Veg"],
+            badges: ["Kienyeji", "+ Accompaniment"],
           },
           {
             name: "Whole Tilapia Fish",
             price: "1,200.00",
             desc: "Fresh Lake Victoria tilapia deep-fried crisp in rich coconut or wet-fry tomato-coriander sauce.",
-            badges: ["Lake Victoria", "+ Accompaniment & Veg"],
+            badges: ["Lake Victoria", "+ Accompaniment"],
           },
           {
             name: "1/2 Kg Goat Meat Package",
             price: "1,000.00",
             desc: "Succulent prime goat cuts roasted, stewed, or stir-fried in tomatoes & fresh dhania.",
-            badges: ["1/2 Kg", "+ Accompaniment & Veg"],
+            badges: ["1/2 Kg", "+ Accompaniment"],
           },
           {
             name: "Fish Fillet",
             price: "1,000.00",
             desc: "Boneless Lake Victoria Nile perch pan-seared golden brown with zesty lemon-herb butter sauce.",
-            badges: ["Boneless", "+ Accompaniment & Veg"],
+            badges: ["Boneless", "+ Accompaniment"],
           },
           {
             name: "Visum Beef Stew (1/2 Kg)",
             price: "950.00",
             desc: "Soft slow-cooked beef cubes simmered with carrots, tomatoes, onions, hoho & dhania.",
-            badges: ["House Signature", "+ Accompaniment & Veg"],
+            badges: ["House Signature", "+ Accompaniment"],
           },
           {
             name: "Dry-Fried Beef Liver",
             price: "650.00",
             desc: "Tender sliced beef liver pan-fried with colorful sweet bell peppers and caramelized onions.",
-            badges: ["+ Accompaniment & Veg"],
+            badges: ["+ Accompaniment"],
           },
           {
             name: "Traditional Matumbo",
             price: "550.00",
             desc: "Slow pot-boiled tripe pan-fried with aromatic onions, garlic, and savory seasoning.",
-            badges: ["Traditional", "+ Accompaniment & Veg"],
+            badges: ["Traditional", "+ Accompaniment"],
           },
           {
             name: "Green Githeri Special",
             price: "400.00",
             desc: "Hearty green maize and garden peas boiled and sautéed with fresh garden spinach.",
-            badges: ["Vegetarian", "+ Accompaniment & Veg"],
+            badges: ["Vegetarian", "+ Accompaniment"],
           },
         ],
       },
@@ -175,7 +181,7 @@ export const MENU_CATEGORIES: MenuCategory[] = [
     subtitle: "Generous platters & celebratory feasts for groups",
     isGroupCategory: true,
     banner:
-      "Served with 2 Accompaniments (Ugali, Rice, or Chapati & Seasonal Vegetables).",
+      "Served with 2 Accompaniments (Ugali, Rice, or Chapati) — Seasonal Vegetables charged aside.",
     groups: [
       {
         name: "Celebration & Sharing Feasts",
@@ -185,7 +191,7 @@ export const MENU_CATEGORIES: MenuCategory[] = [
             price: "36,000.00",
             featured: true,
             isGroupSharing: true,
-            desc: "Slow-braised tender, succulent whole goat meat traditionally prepared with matumbo, served with portions of 20 Chapatis, 10 Ugali & 10 Rice.",
+            desc: "Slow-braised tender, succulent whole goat meat with traditionally prepared matumbo, served with 20 Chapatis, 10 portions of Ugali & 10 portions of Rice.",
             badges: [
               "Featured Banquet",
               "Group Sharing",
@@ -215,9 +221,9 @@ export const MENU_CATEGORIES: MenuCategory[] = [
           },
           {
             name: "Tumbukiza (1 Kg Beef or Goat)",
-            price: "1,900.00",
+            price: "2,000.00",
             isGroupSharing: true,
-            desc: "Simmered meat, potatoes & greens.",
+            desc: "Simmered meat, potatoes, and greens.",
             badges: ["1 Kg Pot", "Group Sharing", "+2 Accompaniments"],
           },
           {
@@ -235,12 +241,18 @@ export const MENU_CATEGORIES: MenuCategory[] = [
     id: "accompaniments-sides",
     domain: "food",
     tabLabel: "Accompaniments & Sides",
-    title: "Accompaniments & Sides",
+    title: "Accompaniments & Sides (Extra Orders)",
     subtitle: "Extra orders of fresh Kenyan staples & garden greens",
     groups: [
       {
         name: "Extra Orders",
         items: [
+          {
+            name: "Seasonal Vegetables",
+            price: "200.00",
+            desc: "Fresh market greens lightly steamed and sautéed crisp.",
+            badges: ["Vegetarian"],
+          },
           {
             name: "Brown Ugali / White Ugali",
             price: "150 / 100",
@@ -262,16 +274,14 @@ export const MENU_CATEGORIES: MenuCategory[] = [
             ],
           },
           {
-            name: "Seasonal Vegetables",
-            price: "200.00",
-            desc: "Fresh market greens lightly steamed and sautéed crisp.",
+            name: "Vegetable Fried Rice / Plain Rice",
+            price: "150 / 100",
+            desc: "Fluffy aromatic rice wok-tossed with diced garden vegetables or steamed plain.",
             badges: ["Vegetarian"],
-          },
-          {
-            name: "Vegetable Fried Rice",
-            price: "150.00",
-            desc: "Fluffy aromatic rice wok-tossed with diced garden vegetables.",
-            badges: ["Vegetarian"],
+            options: [
+              { label: "Vegetable Fried Rice", price: "150.00" },
+              { label: "Plain Rice", price: "100.00" },
+            ],
           },
           {
             name: "Mixed Veg / Sautéed Spinach / Fresh Kachumbari",
@@ -307,8 +317,8 @@ export const MENU_CATEGORIES: MenuCategory[] = [
           {
             name: "Pan-Seared Liver Bites",
             price: "500.00",
-            desc: "Bite-sized prime beef liver sautéed with onions.",
-            badges: [],
+            desc: "Bite-sized prime beef liver sautéed with onions with side chips.",
+            badges: ["Includes Side Chips"],
           },
           {
             name: "Fish Fingers with Chips",
@@ -331,10 +341,10 @@ export const MENU_CATEGORIES: MenuCategory[] = [
           {
             name: "Beef Samosas & Chips / Sausage & Chips",
             price: "300 / 350",
-            desc: "Samosas or sausage & fries.",
+            desc: "Samosas or sausage served with fries.",
             badges: ["Includes Fries"],
             options: [
-              { label: "Samosas & Chips", price: "300.00" },
+              { label: "Beef Samosas & Chips", price: "300.00" },
               { label: "Sausage & Chips", price: "350.00" },
             ],
           },
@@ -415,13 +425,13 @@ export const MENU_CATEGORIES: MenuCategory[] = [
         name: "Hot Infusions, Coffee Bar & Cold Drinks",
         items: [
           {
-            name: "Delmonte Juice (1 Ltr) / Freshly Squeezed Juice Glass",
-            price: "500 / 200",
+            name: "Del Monte Juice (1 Ltr) / Freshly Squeezed Juice Glass",
+            price: "550 / 200",
             drinkType: "cold",
             desc: "Chilled fruit blend or fresh juice.",
             badges: ["Chilled"],
             options: [
-              { label: "Delmonte Juice (1 Ltr)", price: "500.00" },
+              { label: "Del Monte Juice (1 Ltr)", price: "550.00" },
               { label: "Freshly Squeezed Juice Glass", price: "200.00" },
             ],
           },
@@ -429,7 +439,7 @@ export const MENU_CATEGORIES: MenuCategory[] = [
             name: "Pure Special Brewed Tea",
             price: "450.00",
             drinkType: "hot-tea",
-            desc: "Excellent Kenyan Brewed Tea on only milk slowly simmered to perfection.",
+            desc: "Excellent Kenyan brewed tea on only milk slowly simmered to perfection.",
             badges: ["Pure Milk Tea", "Signature"],
           },
           {
@@ -448,10 +458,14 @@ export const MENU_CATEGORIES: MenuCategory[] = [
           },
           {
             name: "Artisanal Tea Pots",
-            price: "250.00",
+            price: "250 / 300",
             drinkType: "hot-tea",
-            desc: "Pot of Black, White, Green, Lemon, or Spiced Masala Tea.",
+            desc: "Pot of Black, White, Green, Lemon (250) or All Spiced Tea — Masala, Ginger, Cardamom Tea (300).",
             badges: ["Tea Pot"],
+            options: [
+              { label: "Black, White, Green, or Lemon Tea Pot", price: "250.00" },
+              { label: "All Spiced Tea (Masala, Ginger, Cardamom)", price: "300.00" },
+            ],
           },
           {
             name: "Black Tea with Lemon",
@@ -461,31 +475,28 @@ export const MENU_CATEGORIES: MenuCategory[] = [
             badges: [],
           },
           {
-            name: "Coffee & Tea Mug Station",
-            price: "200 – 100",
-            drinkType: "coffee-porridge",
-            desc: "Freshly pulled espresso specialties, coffee mugs, and rich hot chocolate.",
-            badges: ["Barista Station"],
-            options: [
-              { label: "Double Espresso", price: "200.00" },
-              {
-                label: "Cappuccino / Latte / Mochaccino / Coffee / Hot Chocolate",
-                price: "150.00",
-              },
-              { label: "Single Espresso", price: "100.00" },
-            ],
-          },
-          {
             name: "Chilled Sodas & Water",
-            price: "200 – 100",
+            price: "200 / 150 / 100",
             drinkType: "cold",
-            desc: "Refreshing bottled mineral water and chilled carbonated sodas.",
+            desc: "Keringet 1L (200), Safari 1L (150), Safari 500ml (100), Soda (100).",
             badges: ["Cold Drinks"],
             options: [
               { label: "Keringet 1L", price: "200.00" },
               { label: "Safari 1L", price: "150.00" },
               { label: "Safari 500ml", price: "100.00" },
               { label: "Soda", price: "100.00" },
+            ],
+          },
+          {
+            name: "Coffee & Tea Mug Station",
+            price: "200 / 150 / 100",
+            drinkType: "coffee-porridge",
+            desc: "Double Espresso / Double Cappuccino / Double Latte / Double Mochaccino (200), Single Cappuccino / Single Latte / Coffee / Hot Chocolate (150), Single Espresso (100).",
+            badges: ["Barista Station"],
+            options: [
+              { label: "Double Espresso / Cappuccino / Latte / Mochaccino", price: "200.00" },
+              { label: "Single Cappuccino / Single Latte / Coffee / Hot Chocolate", price: "150.00" },
+              { label: "Single Espresso", price: "100.00" },
             ],
           },
         ],
