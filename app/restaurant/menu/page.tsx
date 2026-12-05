@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { Suspense, useEffect, useRef, useState } from "react";
 import { useSearchParams, useRouter } from "next/navigation";
 import {
   MENU_CATEGORIES,
@@ -159,6 +159,14 @@ function parseMode(val: string | null): MenuMode {
 }
 
 export default function RestaurantMenuPage() {
+  return (
+    <Suspense>
+      <RestaurantMenuContent />
+    </Suspense>
+  );
+}
+
+function RestaurantMenuContent() {
   const searchParams = useSearchParams();
   const router = useRouter();
 
